@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="AdSkip.App/AdSkip.App.csproj" />
+  <Project Path="AdSkip.Core/AdSkip.Core.csproj" />
+  <Project Path="AdSkip.Tests/AdSkip.Tests.csproj" />
+</Solution>
